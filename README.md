@@ -13,7 +13,7 @@
 
 1. 克隆仓库
    ```bash
-   git clone https://github.com/YOUR_USERNAME/dota2-agent.git
+   git clone https://github.com/4ghan1m/dota2-agent.git
    cd dota2-agent
    ```
 
