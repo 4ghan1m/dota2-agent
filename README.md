@@ -53,7 +53,7 @@
 - **前端**: Streamlit
 - **AI**: DeepSeek API (OpenAI 兼容接口)
 - **数据**: OpenDota API
-- **语言**: Python 3.9
+- **语言**: ≥Python 3.9
 
 ## 依赖
 
